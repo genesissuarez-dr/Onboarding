@@ -2,25 +2,33 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #201820;
+
+  /* Digital Resource brand palette (sampled from the logo) */
+  --dr-dark: #201820;
+  --dr-orange: #f09018;
+  --dr-orange-dark: #d97d0c;
+  --dr-blue: #20a8e0;
+  --dr-lime: #d0d820;
+  --dr-gray: #787888;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
+  --font-sans: var(--font-inter-tight);
   --font-mono: var(--font-geist-mono);
-}
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-brand: var(--dr-orange);
+  --color-brand-dark: var(--dr-orange-dark);
+  --color-ink: var(--dr-dark);
+  --color-dr-blue: var(--dr-blue);
+  --color-dr-lime: var(--dr-lime);
+  --color-dr-gray: var(--dr-gray);
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-inter-tight), system-ui, sans-serif;
 }
